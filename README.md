@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/aakashbansalgit/agency-mbs-prepayment/actions/workflows/tests.yml/badge.svg)](https://github.com/aakashbansalgit/agency-mbs-prepayment/actions/workflows/tests.yml)
 
-When mortgage rates dipped in September 2024, Fannie Mae loans from early 2023 over $400k went from 7.6% to 16.0% CPR in a month, while loans from early 2022, with no refinancing incentive, did not move.
+When mortgage rates dipped in September 2024, Fannie Mae loans from early 2023 over $400k went from 7.6% CPR in July to 16.0% in October, while loans from early 2022, with no refinancing incentive, did not move.
 
 ![](results/figures/cpr_by_balance.png)
 Prepayment, credit and loss severity analysis on Fannie Mae's public Single-Family Loan Performance data, written for Structured Credit at the University of Illinois. The quarterly files are pipe-delimited, one row per loan per month, and run to tens of gigabytes each, so everything streams in chunks and reads only the columns it needs.
