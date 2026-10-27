@@ -20,8 +20,6 @@ CPR = 1 - (1 - SMM)^12
 
 `fnma/loss_severity.py` finds loans liquidated through a third-party sale, short sale or REO and computes severity as the balance at liquidation plus foreclosure, preservation and recovery costs, less net sale proceeds, over the balance. The balance is the last positive one before the loan went to zero, because the zero-balance month itself reports nothing. Costs and proceeds are taken from whichever row reports them, since Fannie can post them months after the disposition. Severity is summarised by vintage, state and liquidation type, both balance-weighted and as a median loan.
 
-An earlier version of the severity script left the unpaid balance out of the loss, so every severity it produced was understated, and it read the balance from the zero-balance row. Both are fixed here, and the tests cover them.
-
 `tools/build_dataset.py` combines several quarterly files into one cleaned CSV or Parquet file, assigning column names and types from Fannie's data dictionary and writing a validation report of type, length and enumeration violations.
 
 ## Results on the 2022Q1 and 2023Q1 acquisitions
